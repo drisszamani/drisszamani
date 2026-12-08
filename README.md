@@ -40,6 +40,10 @@ Most of my professional work lives in private repositories. I keep proprietary c
 | Networking & OT | TCP/IP, VLANs, Cisco, SNMP, Modbus |
 | Applied AI | LLM integration and workflow automation |
 
+## Selected public work
+
+- [Microservices Architecture Case Study](https://github.com/drisszamani/Case-Study) — an earlier Java/Spring Boot engineering project exploring service discovery, API gateways, containerization and deployment automation. Documented as a learning project, not a production system.
+
 ## Current focus
 
 I am deepening my expertise in software architecture, system design and the engineering of reliable operational platforms, with a particular interest in technical leadership.
