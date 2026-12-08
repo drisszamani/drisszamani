@@ -1,140 +1,55 @@
-<h1 align="center">Driss Zamani</h1>
+# Driss Zamani
 
-<h3 align="center">
-Data Center & OT Network Engineer
-</h3>
+**Software & Critical Infrastructure Engineer**
 
-<p align="center">
-Bridging software engineering with critical infrastructure to build resilient, scalable, and intelligent systems for datacenters and industrial environments.
-</p>
+I design and build software systems for operationally complex environments, where reliability, security and maintainability matter as much as functionality.
+
+Based in Morocco · [LinkedIn](https://www.linkedin.com/in/drisszamani/)
 
 ---
 
-## About Me
+## What I build
 
-- Data Center & OT Network Engineer based in Morocco
-- Building software platforms for datacenter operations, compliance, and infrastructure management
-- Focused on critical infrastructure, observability, automation, and resilient architectures
-- Passionate about engineering systems that combine infrastructure reliability with modern software design
+My work sits at the intersection of software engineering, data center operations and operational technology (OT).
 
-### Areas of Interest
+| Domain | Engineering focus |
+| :--- | :--- |
+| **Data center infrastructure** | Capacity management, asset modeling, infrastructure inventory and operational visibility |
+| **Maintenance management** | Equipment lifecycle, preventive maintenance, intervention workflows and operational reporting |
+| **SaaS & business platforms** | Full-stack applications, domain modeling, role-based access control and workflow automation |
+| **Infrastructure & OT** | Network segmentation, infrastructure monitoring, automation and security |
+| **Compliance engineering** | Audit readiness, evidence management and corrective action tracking |
 
-- Datacenter Engineering
-- OT/IT Convergence
-- Software Architecture
-- AI Systems
-- Infrastructure Automation
-- Compliance Engineering
-- Observability & Reliability
+Most of my professional work lives in private repositories. I keep proprietary code, infrastructure details and client data confidential.
 
----
+## Engineering approach
 
-## Current Focus
+- **Architecture:** clear domain boundaries, explicit trade-offs and maintainable system design.
+- **Quality:** automated testing, incremental changes, pull requests and reproducible development environments.
+- **Operations:** deployment, observability, security and reliability considered throughout the software lifecycle.
+- **Product:** understand the operational problem first; build the simplest solution that solves it effectively.
 
-- Datacenter compliance & certification platforms
-- DCIM / urbanization systems
-- OT network engineering & Cisco technologies
-- Infrastructure automation & orchestration
-- AI-assisted operational tooling
-- Scalable backend architectures with Django & Spring Boot
+## Technology stack
 
----
+| Layer | Technologies |
+| :--- | :--- |
+| Backend | Python, Django, Django REST Framework |
+| Frontend | TypeScript, React, Next.js |
+| Data & caching | PostgreSQL, Redis |
+| Infrastructure & delivery | Linux, Docker, Git, CI/CD |
+| Networking & OT | TCP/IP, VLANs, Cisco, SNMP, Modbus |
+| Applied AI | LLM integration and workflow automation |
 
-## Tech Stack
+## Current focus
 
-### Infrastructure & Networking
+I am deepening my expertise in software architecture, system design and the engineering of reliable operational platforms, with a particular interest in technical leadership.
 
-![Cisco](https://img.shields.io/badge/Cisco-1D63ED?style=for-the-badge&logo=cisco&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=white)
+## GitHub activity
 
----
+My contribution history reflects ongoing work across personal and professional projects. Private repository details are intentionally not disclosed here.
 
-### Backend
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/SpringBoot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+[View contribution history](https://github.com/drisszamani#year-list-container) · [Explore public repositories](https://github.com/drisszamani?tab=repositories)
 
 ---
 
-### Frontend
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-
----
-
-### AI & Data
-
-![OpenAI](https://img.shields.io/badge/OpenAI-000000?style=for-the-badge&logo=openai&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-
----
-
-## Engineering Interests
-
-- Critical Infrastructure
-- Datacenter Architecture
-- OT Security
-- Infrastructure Resilience
-- Compliance Engineering
-- System Design
-- Automation & Observability
-- AI for Infrastructure Operations
-
----
-
-## GitHub Analytics
-
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img
-      src="https://github-profile-trophy.vercel.app/?username=drisszamani&theme=flat&no-frame=true&no-bg=true&margin-w=15&column=7"
-      alt="GitHub Trophies"
-    />
-  </a>
-</p>
-
-<p align="center">
-  <img
-    width="49%"
-    src="https://github-readme-stats.vercel.app/api?username=drisszamani&show_icons=true&theme=default&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github"
-  />
-
-  <img
-    width="49%"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=drisszamani&layout=compact&theme=default&hide_border=true&langs_count=8"
-  />
-</p>
-
-<p align="center">
-  <img
-    width="85%"
-    src="https://streak-stats.demolab.com?user=drisszamani&theme=default&hide_border=true"
-    alt="GitHub Streak"
-  />
-</p>
-
-<p align="center">
-  <img
-    width="100%"
-    src="https://github-readme-activity-graph.vercel.app/graph?username=drisszamani&theme=minimal&hide_border=true&area=true"
-    alt="Activity Graph"
-  />
-</p>
-
----
-
-## Philosophy
-
-> Great infrastructure is invisible when it works, and catastrophic when it fails.  
-> My mission is to engineer systems that are resilient, observable, secure, and scalable.
-
----
-
-## Connect
-
-- LinkedIn: https://www.linkedin.com/in/drisszamani/
+[LinkedIn](https://www.linkedin.com/in/drisszamani/) · [GitHub](https://github.com/drisszamani)
